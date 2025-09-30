@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wanderlust Journal</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+      min-height: 100vh;
+      color: #222;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1em 2em;
+      background: rgba(255,255,255,0.7);
+      position: sticky;
+      top: 0; z-index: 10;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.03);
+    }
+    .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+      letter-spacing: 1px;
+      color: #f67280;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2em;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #222;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover {
+      color: #f67280;
+    }
+    section {
+      max-width: 800px;
+      margin: 4em auto;
+      padding: 2em;
+      background: rgba(255,255,255,0.85);
+      border-radius: 2em;
+      box-shadow: 0 4px 32px 0 rgba(250, 163, 70, 0.09);
+      text-align: center;
+    }
+    #home .cta-btn {
+      background: linear-gradient(90deg, #f67280 0%, #c06c84 100%);
+      color: #fff;
+      padding: 0.8em 2em;
+      border: none;
+      border-radius: 2em;
+      font-size: 1em;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(246, 114, 128, 0.12);
+      transition: background 0.3s;
+      margin-top: 2em;
+    }
+    #home .cta-btn:hover {
+      background: linear-gradient(90deg, #c06c84 0%, #f67280 100%);
+    }
+    .contact-form {
+      text-align: left;
+      margin: 0 auto;
+      max-width: 400px;
+    }
+    .contact-form label {
+      font-weight: 500;
+      display: block;
+      margin-top: 18px;
+      margin-bottom: 2px;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border-radius: 5px;
+      border: 1px solid #f6d365;
+      font-size: 1em;
+    }
+    .contact-form button {
+      background: #f67280;
+      color: #fff;
+      padding: 0.7em 2em;
+      border: none;
+      border-radius: 1em;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .contact-form button:hover {
+      background: #355c7d;
+    }
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 1em;
+      }
+      section {
+        padding: 1em;
+      }
+      .logo {
+        font-size: 1.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Wanderlust</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#destination">Destination</a></li>
+      <li><a href="#tips">Tips</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+<br>
+<br>
+  <section id="home">
+    <h1>Explore. Dream. Discover.</h1>
+    <p>Join Wanderlust Journal to find inspiring stories, travel guides, and breathtaking destinations around the world. Adventure is just a click away!</p>
+    <button class="cta-btn" onclick="window.location='#destination'">Start Your Journey</button>
+  </section>
+
+
+  <section id="destination">
+    <h2>Top Destinations</h2>
+    <p>From the Swiss Alps to the beaches of Bali, our guides help you find the best places to visit for every kind of traveler.</p>
+    <ul style="text-align:left; margin-top:2em;">
+      <li><strong>Paris, France</strong> – The City of Lights</li>
+      <li><strong>Kyoto, Japan</strong> – Tradition and Cherry Blossoms</li>
+      <li><strong>Cape Town, South Africa</strong> – Oceans, Mountains, and Vineyards</li>
+      <li><strong>Machu Picchu, Peru</strong> – A Wonder of the World</li>
+    </ul>
+  </section>
+<br>
+<br>
+  <section id="tips">
+    <h2>Travel Tips</h2>
+    <p>Smart, practical advice for every leg of your journey:</p>
+    <ul style="text-align:left; margin-top:2em;">
+      <li>Plan ahead, but leave room for adventure.</li>
+      <li>Pack light and smart for maximum comfort.</li>
+      <li>Learn basic local phrases to enrich your experience.</li>
+      <li>Respect local cultures and preserve the environment.</li>
+    </ul>
+  </section>
+<br>
+<br>
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form class="contact-form">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p style="margin-top:2em;">Or email: wanderlust@example.com</p>
+  </section>
+</body>
+</html>
